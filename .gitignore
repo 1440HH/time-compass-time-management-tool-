@@ -1,0 +1,15 @@
+# Electron 解压目录（体积大，仅供本地调试，不必上传）
+win-unpacked/
+
+# 打包调试文件（可能含本机用户名和工程路径）
+builder-debug.yml
+builder-effective-config.yaml
+
+# 便携版 exe 体积约 77MB，建议通过 GitHub Releases 发布，不放进普通 commit
+# 若你确实想直接 commit 到仓库，删掉下面这一行即可（GitHub 单文件上限 100MB）
+*.exe
+
+# 系统杂项
+.DS_Store
+Thumbs.db
+desktop.ini
